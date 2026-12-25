@@ -1,0 +1,6 @@
+{
+  "name": "Ателье Пинап",
+  "description": "Интерактивная студия стилизации фотографии в эстетике винтажного пинап-арта 1950-х годов с просмотром до/после и конструктором постеров.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
